@@ -1,16 +1,60 @@
-## Hi there 👋
+# 👋 Hi, I'm Sofia Meléndez
 
-<!--
-**sofiamelendezf/sofiamelendezf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Systems Engineering Student from Costa Rica.
 
-Here are some ideas to get you started:
+I am currently building my skills in:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔐 Cybersecurity
+- 🌐 Networking
+- ☁️ Cloud Computing
+- 🐧 Linux
+- 🖥️ System Administration
+
+My goal is to become a Cybersecurity and Networking professional while documenting everything I learn through labs, notes, and hands-on projects.
+
+---
+
+# 📂 About this GitHub
+
+This GitHub is my learning portfolio.
+
+Here I will upload:
+
+- 📚 Cisco Networking Academy labs
+- 🌐 Networking exercises
+- 🔐 Cybersecurity labs
+- ☁️ Cloud Computing projects
+- 🐧 Linux practice
+- 📝 Technical notes
+- 💻 Personal projects
+- 🎓 University projects (when possible)
+
+---
+
+# 🚀 Current Learning
+
+- Cisco Networking
+- Cybersecurity Fundamentals
+- Cloud Fundamentals
+- Linux
+- Git & GitHub
+
+---
+
+# 🛠️ Technologies
+
+- Cisco Packet Tracer
+- Wireshark
+- Kali Linux
+- Ubuntu
+- Windows Server
+- Git
+- GitHub
+
+---
+
+# 📫 Connect with me
+
+📍 Costa Rica
+
+Learning every day 🌱
