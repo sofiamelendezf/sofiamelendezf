@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Sofia Meléndez
 
-🎓 Systems Engineering Student from Costa Rica.
+🎓 Systems Engineering from Costa Rica.
 
 I am currently building my skills in:
 
