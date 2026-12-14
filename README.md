@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Sofia Meléndez
 
-🎓 Systems Engineer from Costa Rica.
+🎓 Systems Engineer | Costa Rica 💚
 
 I am currently building my skills in:
 
